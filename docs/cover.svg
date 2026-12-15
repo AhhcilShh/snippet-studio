@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 328" width="1100" height="328" role="img" aria-labelledby="title">
+  <title id="title">Snippet Studio. A JavaScript greeting on an Iris gradient.</title>
+  <defs>
+    <linearGradient id="iris" x2="100%" y2="72%">
+      <stop stop-color="#5756ec"/><stop offset=".48" stop-color="#a792ff"/><stop offset=".8" stop-color="#ffaacf"/><stop offset="1" stop-color="#ffd3a7"/>
+    </linearGradient>
+    <linearGradient id="light"><stop stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1100" height="328" rx="22" fill="url(#iris)"/>
+  <path fill="url(#light)" d="M0 292 Q185 309 470 0H615Q352 325 0 320Z"/>
+  <g fill="#171632" font-family="Arial, sans-serif">
+    <text x="57" y="86" font-family="monospace" font-size="15" letter-spacing="3">CODE TO PNG</text>
+    <g font-size="76" font-weight="700" letter-spacing="-3"><text x="53" y="168">Snippet</text><text x="53" y="243">Studio</text></g>
+  </g>
+  <rect x="430" y="57" width="612" height="246" rx="19" fill="#382550" opacity=".14"/>
+  <rect x="430" y="41" width="612" height="246" rx="19" fill="#1c1d32"/>
+  <g font-family="monospace" fill="#eff1ff" font-size="19">
+    <circle cx="457" cy="70" r="6" fill="#ff7976"/><circle cx="478" cy="70" r="6" fill="#ffcb6a"/><circle cx="499" cy="70" r="6" fill="#64d78f"/>
+    <text x="728" y="76" font-size="15" fill="#bdbdd7" text-anchor="middle">hello.js</text>
+    <text x="466" y="129"><tspan fill="#ce9afa">function</tspan> <tspan fill="#92c8ff">greet</tspan>(name) {</text>
+    <text x="510" y="161"><tspan fill="#ce9afa">return</tspan> <tspan fill="#99ebb5">'Halo, '</tspan> + name</text>
+    <text x="466" y="193">}</text>
+    <text x="466" y="245"><tspan fill="#92c8ff">greet</tspan>(<tspan fill="#99ebb5">'Athena'</tspan>) <tspan fill="#a0a3bd">// Halo, Athena</tspan></text>
+  </g>
+</svg>
